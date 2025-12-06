@@ -1,0 +1,121 @@
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #f0f4f8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.calculator-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  padding: 12px;
+  background-color: #2d3748;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+
+.calc-container {
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.4);
+  border-radius: 20px;
+  overflow: hidden;
+  transition: transform 0.3s ease-in-out;
+}
+
+.calc-container:hover {
+  transform: translateY(-5px);
+}
+
+.display {
+  background-color: #1a202c;
+  padding: 20px;
+  text-align: right;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  color: #e2e8f0;
+}
+
+.previous-operand {
+  font-size: 1.5rem;
+  min-height: 2rem;
+  color: #a0aec0;
+}
+
+.current-operand {
+  font-size: 3rem;
+  font-weight: 600;
+  word-wrap: break-word;
+  word-break: break-all;
+}
+
+.btn {
+  font-size: 1.5rem;
+  height: 60px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  font-weight: 600;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.btn:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.3);
+}
+
+.btn:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.operator {
+  background-color: #f6ad55;
+  color: #2d3748;
+}
+.operator:hover {
+  background-color: #ed8936;
+}
+
+.number {
+  background-color: #4a5568;
+  color: #ffffff;
+}
+.number:hover {
+  background-color: #2d3748;
+}
+
+.control {
+  background-color: #a0aec0;
+  color: #2d3748;
+}
+.control:hover {
+  background-color: #718096;
+}
+
+.equals {
+  background-color: #63b3ed;
+  color: #1a202c;
+  grid-column: span 2;
+}
+.equals:hover {
+  background-color: #4299e1;
+}
+
+.span-2 {
+  grid-column: span 2;
+}
+
+.active-key {
+  border: 3px solid #f6ad55 !important;
+  opacity: 1 !important;
+  transform: scale(0.98);
+}
